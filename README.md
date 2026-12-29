@@ -14,13 +14,13 @@ Predicting which customers of an online store will stop buying, so the store kno
 ## Dashboard
 
 ### Overview
-![Overview page: sales, churn rate and one-day buyers](images/overview.png)
+![Overview page: sales, churn rate and one-day buyers](overview.png)
 
 ### Customers at Risk
-![Customers at Risk page: churn and spending by risk group, and who to contact first](images/customers_at_risk.png)
+![Customers at Risk page: churn and spending by risk group, and who to contact first](customers_at_risk.png)
 
 ### Cancellations
-![Cancellations page: top cancelled products and monthly cancelled value](images/cancellations.png)
+![Cancellations page: top cancelled products and monthly cancelled value](cancellations.png)
 
 ## The problem
 
@@ -77,8 +77,8 @@ The top customer on the first priority list appeared to have spent £77,556. The
 | `prepare_dashboard.py` | Creates the data files for Power BI |
 | `run_sql.py` | Runs a `.sql` file and prints the result |
 | `db.py` | Connects Python to MySQL |
-| `dashboard/` | Power BI dashboard (open `churn_dashboard.pbix`) |
-| `dashboard_data/` | Data files used by the dashboard |
+| `churn_dashboard.pbix` | Power BI dashboard |
+| `customers.csv`, `monthly_sales.csv`, `product_cancellations.csv` | Data files used by the dashboard |
 
 ## Run it yourself
 
@@ -95,7 +95,7 @@ python model.py
 python prepare_dashboard.py
 ```
 
-5. Open `dashboard/churn_dashboard.pbix` in Power BI Desktop to view the dashboard. To refresh it with your own files, go to **Transform data > Edit parameters**, change `DataFolder` to the full path of your `dashboard_data` folder (ending with `\`), and click **Refresh**.
+5. Open `churn_dashboard.pbix` in Power BI Desktop to view the dashboard. To refresh it with your own files, go to **Transform data > Edit parameters**, change `DataFolder` to the full path of the `dashboard_data` folder that the last script creates (ending with `\`), and click **Refresh**.
 
 ## Data source
 
